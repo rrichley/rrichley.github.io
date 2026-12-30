@@ -1,0 +1,62 @@
+site_name: Rob Richley
+site_url: https://robrichley.com
+site_description: Cloud Engineering, Infrastructure as Code and Python
+site_author: Rob Richley
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: blue grey
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+  - tables
+
+nav:
+  - Home: index.md
+  - Python:
+      - Overview: python/index.md
+      - Chapter 1 - Getting Started: python/chapter-01.md
+      - Chapter 2 - Variables and Simple Data Types: python/chapter-02.md
+  - Terraform:
+      - Overview: terraform/index.md
+  - Azure:
+      - Overview: azure/index.md
+  - Azure DevOps:
+      - Overview: azure-devops/index.md
+  - GCP:
+      - Overview: gcp/index.md
+  - Projects:
+      - Overview: projects/index.md
+  - About:
+      - About Me: about/index.md
+
+copyright: Copyright &copy; 2026 Rob Richley
