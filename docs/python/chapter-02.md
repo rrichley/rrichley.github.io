@@ -777,8 +777,6 @@ considered when calculating remaining available addresses.
 
 ## Common Mistakes
 
-
-
 ### Forgetting method parentheses
 
 Incorrect:
